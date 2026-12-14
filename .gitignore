@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.venv/
+/data/raw/*
+!/data/raw/.gitkeep
+/data/processed/*
+!/data/processed/.gitkeep
+/runs/*
+!/runs/.gitkeep
+data/processed/*
+/logs/tests
+*.pt
+__pycache__/
+.venv/
+!.gitkeep
